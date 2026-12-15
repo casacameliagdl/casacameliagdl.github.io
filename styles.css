@@ -322,10 +322,10 @@ select { appearance: none; -webkit-appearance: none; width: 100%; min-height: 54
 
 /* Responsivo */
 @media (max-width: 980px) {
-  .nav-links { position: fixed; inset: 0; top: 0; z-index: -1; background: var(--polvo); flex-direction: column; justify-content: center; gap: 22px; opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s; }
+  .nav-links { position: fixed; inset: 0; top: 0; z-index: -1; background: var(--polvo); flex-direction: column; justify-content: center; gap: 22px; padding: 90px var(--gut) 40px; overflow-y: auto; height: 100dvh; opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s; }
   .nav-links a:not(.btn) { font: 400 34px/1 var(--serif); color: var(--cacao); }
   .nav-links .btn { margin-top: 12px; min-height: 52px; font-size: 15px; }
-  .nav.open .nav-links { opacity: 1; visibility: visible; }
+  .nav.open { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--polvo); } .nav.open .nav-links { opacity: 1; visibility: visible; }
   .burger { display: block; }
   .hero { grid-template-columns: 1fr; }
   .hero-art { width: min(82%, 420px); margin-top: 8px; }
